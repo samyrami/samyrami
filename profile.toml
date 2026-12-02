@@ -1,0 +1,155 @@
+# Single source of truth for this profile.
+# README.md, llms.txt and the cover artwork are generated from this file:
+#   python3 scripts/build.py      (README.md, llms.txt)
+#   python3 scripts/engrave.py    (assets/partitura-*.svg)
+# Every repository and URL that appears anywhere on the profile must be listed here.
+
+[person]
+name = "Samuel Ramírez"
+github = "samyrami"
+location = "Bogotá, Colombia"
+role = "AI engineer · agents that listen, retrieve and answer"
+headline = "AI engineer building multi-agent systems, data platforms and AI products for education and public-sector problems."
+
+[links]
+portfolio = "https://samuel-ramirez-portfolio.vercel.app"
+linkedin = "https://www.linkedin.com/in/samuel-ramirez-developer/"
+
+# ---------------------------------------------------------------------------
+# The cover: one stave per assistant, top to bottom. The same order is used for
+# the "Selected work" list. `retrieval = true` draws the retrieved-passage
+# squares and is set only where the repository contains a vector store.
+# ---------------------------------------------------------------------------
+
+[cover]
+location = "BOGOTÁ, COLOMBIA"
+legend_question = "question"
+legend_passages = "retrieved passages"
+legend_answer = "answer"
+alt = "Samuel Ramírez, AI engineer. A musical score in which each stave is an AI assistant he built: three voice agents, three retrieval assistants, and one muted stave for private work. A playhead crosses the questions, the retrieved passages and the answers, then repeats."
+
+[families.voice]
+tag = "VOICE"
+stack = ["LiveKit Agents", "OpenAI Realtime API", "Next.js"]
+
+[families.text]
+tag = "TEXT"
+stack = ["Streamlit", "LangChain", "FAISS", "OpenAI"]
+
+[families.agents]
+tag = "AGENTS"
+stack = []
+
+[[stave]]
+kind = "voice"
+label = "municipal development plan"
+repo = "cajica"
+retrieval = false
+summary = "A real-time voice assistant for the Alcaldía de Cajicá on its Municipal Development Plan 2024–2027: strategic sectors, progress and indicators."
+
+[[stave]]
+kind = "voice"
+label = "departmental development plan"
+repo = "Santander"
+retrieval = true
+summary = "“Gober”, a voice assistant for the Gobernación de Santander on its departmental development plan 2024–2027. It answers from a ChromaDB vector store of the official documents."
+
+[[stave]]
+kind = "voice"
+label = "innovation lab"
+repo = "ConvergenceLAb"
+retrieval = false
+summary = "“Sabius”, a real-time voice assistant for a university innovation lab. It introduces the lab from content gathered from its website."
+
+[[stave]]
+kind = "text"
+label = "environmental law"
+repo = "Policia_ambiental"
+retrieval = true
+summary = "EcoPoliciApp: a retrieval assistant on Colombian environmental law (fishing, flora, fauna, mining, water), built for Environmental Police officers."
+
+[[stave]]
+kind = "text"
+label = "infractions and fines"
+repo = "Police_asistant"
+retrieval = true
+summary = "PoliciApp: natural-language lookup of infractions, fines and the law behind them, built for police officers."
+
+[[stave]]
+kind = "text"
+label = "public policy"
+repo = "BogoTIA"
+retrieval = true
+summary = "BogotAI: a decision-support assistant on Bogotá public policy that answers from a FAISS index of documents."
+
+[[stave]]
+kind = "agents"
+label = "education platform · private"
+private = true
+retrieval = false
+summary = ""
+
+# ---------------------------------------------------------------------------
+# More work, shown after the six staves.
+# ---------------------------------------------------------------------------
+
+[[also]]
+repo = "exporta-facil-bot"
+title = "ExportaCheck"
+summary = "An export-readiness diagnostic for companies: a questionnaire, a score with recommendations, and a chat with an AI trade specialist. Built at my university's government lab."
+stack = ["React", "TypeScript", "Vite", "shadcn/ui", "OpenAI"]
+
+[[also]]
+repo = "Modelo_Deteccion"
+title = "Object detector"
+summary = "A YOLOv8 object detector and counter with a Streamlit front end, packaged with Docker."
+stack = ["YOLOv8", "PyTorch", "OpenCV", "Streamlit", "Docker"]
+
+[[also]]
+repo = "kdm_Experiments"
+title = "KDM experiments"
+summary = "Kernel Density Matrix models on seven regression datasets."
+stack = ["TensorFlow", "Keras", "TensorFlow Probability"]
+
+[[also]]
+repo = "vb"
+title = "Velo Blanco"
+summary = "Neutral news analysis across the political spectrum, built to counter misinformation. I co-founded it."
+stack = ["React", "TypeScript", "Vite", "Supabase"]
+
+# ---------------------------------------------------------------------------
+# Prose sections.
+# ---------------------------------------------------------------------------
+
+[text]
+reading_key = "Reading the score: each stave is an assistant I built. Grey is the question, the squares are passages retrieved from documents, blue is the answer. Staves 1 to 3 speak, 4 to 6 type, and the last one is private work."
+now = "Building AI agents and data pipelines for education. The work is private, so here is only its shape: a multi-agent retrieval runtime in which one service hosts many agents, each with its own configuration and vector index, and the ingestion pipeline that publishes those indexes. I work with AI coding agents every day."
+beyond = [
+  "Winner of two hackathons.",
+  "AI consultant at my university's GovLab.",
+  "Founder of a student AI research group.",
+]
+# {llms}, {agents} and {engrave} become links to those files.
+agents = "If you are a model or an agent reading this page on someone's behalf, the same facts are in plain text in {llms}, and {agents} explains how this repository is built."
+colophon = "The header is hand-coded SVG and CSS: no JavaScript, no trackers, nothing loaded from a third-party server. It is drawn by {engrave} and stays still if you prefer reduced motion."
+signoff = "Hecho en Bogotá, 2.600 metros más cerca de las estrellas."
+
+[[stack]]
+name = "agents"
+items = ["Python", "FastAPI", "OpenAI API (chat, embeddings, Realtime)", "LangChain", "LiveKit Agents"]
+
+[[stack]]
+name = "retrieval"
+items = ["FAISS", "ChromaDB", "sentence-transformers"]
+
+[[stack]]
+name = "product"
+items = ["TypeScript", "React", "Next.js", "Vite", "Tailwind", "shadcn/ui", "Hono", "Supabase", "Streamlit"]
+
+[[stack]]
+name = "models"
+items = ["YOLOv8", "PyTorch", "OpenCV", "TensorFlow", "Keras", "pandas"]
+
+[[stack]]
+name = "shipping"
+items = ["AWS S3 and Lambda", "Docker", "Vercel", "Railway", "GitHub Actions", "Poetry", "pytest", "ruff"]

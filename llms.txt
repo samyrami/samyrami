@@ -1,0 +1,42 @@
+# Samuel Ramírez
+
+> AI engineer building multi-agent systems, data platforms and AI products for education and public-sector problems. Based in Bogotá, Colombia.
+
+This file states the same facts as the profile at https://github.com/samyrami in plain text.
+It is generated from profile.toml in https://github.com/samyrami/samyrami.
+
+## Selected work
+
+- [cajica](https://github.com/samyrami/cajica) (voice): A real-time voice assistant for the Alcaldía de Cajicá on its Municipal Development Plan 2024–2027: strategic sectors, progress and indicators. Stack: LiveKit Agents, OpenAI Realtime API, Next.js.
+- [Santander](https://github.com/samyrami/Santander) (voice): “Gober”, a voice assistant for the Gobernación de Santander on its departmental development plan 2024–2027. It answers from a ChromaDB vector store of the official documents. Stack: LiveKit Agents, OpenAI Realtime API, Next.js.
+- [ConvergenceLAb](https://github.com/samyrami/ConvergenceLAb) (voice): “Sabius”, a real-time voice assistant for a university innovation lab. It introduces the lab from content gathered from its website. Stack: LiveKit Agents, OpenAI Realtime API, Next.js.
+- [Policia_ambiental](https://github.com/samyrami/Policia_ambiental) (text): EcoPoliciApp: a retrieval assistant on Colombian environmental law (fishing, flora, fauna, mining, water), built for Environmental Police officers. Stack: Streamlit, LangChain, FAISS, OpenAI.
+- [Police_asistant](https://github.com/samyrami/Police_asistant) (text): PoliciApp: natural-language lookup of infractions, fines and the law behind them, built for police officers. Stack: Streamlit, LangChain, FAISS, OpenAI.
+- [BogoTIA](https://github.com/samyrami/BogoTIA) (text): BogotAI: a decision-support assistant on Bogotá public policy that answers from a FAISS index of documents. Stack: Streamlit, LangChain, FAISS, OpenAI.
+- [ExportaCheck](https://github.com/samyrami/exporta-facil-bot): An export-readiness diagnostic for companies: a questionnaire, a score with recommendations, and a chat with an AI trade specialist. Built at my university's government lab. Stack: React, TypeScript, Vite, shadcn/ui, OpenAI.
+- [Object detector](https://github.com/samyrami/Modelo_Deteccion): A YOLOv8 object detector and counter with a Streamlit front end, packaged with Docker. Stack: YOLOv8, PyTorch, OpenCV, Streamlit, Docker.
+- [KDM experiments](https://github.com/samyrami/kdm_Experiments): Kernel Density Matrix models on seven regression datasets. Stack: TensorFlow, Keras, TensorFlow Probability.
+- [Velo Blanco](https://github.com/samyrami/vb): Neutral news analysis across the political spectrum, built to counter misinformation. I co-founded it. Stack: React, TypeScript, Vite, Supabase.
+
+## Now
+
+Building AI agents and data pipelines for education. The work is private, so here is only its shape: a multi-agent retrieval runtime in which one service hosts many agents, each with its own configuration and vector index, and the ingestion pipeline that publishes those indexes. I work with AI coding agents every day.
+
+## Beyond the repositories
+
+- Winner of two hackathons.
+- AI consultant at my university's GovLab.
+- Founder of a student AI research group.
+
+## Stack
+
+- agents: Python, FastAPI, OpenAI API (chat, embeddings, Realtime), LangChain, LiveKit Agents
+- retrieval: FAISS, ChromaDB, sentence-transformers
+- product: TypeScript, React, Next.js, Vite, Tailwind, shadcn/ui, Hono, Supabase, Streamlit
+- models: YOLOv8, PyTorch, OpenCV, TensorFlow, Keras, pandas
+- shipping: AWS S3 and Lambda, Docker, Vercel, Railway, GitHub Actions, Poetry, pytest, ruff
+
+## Contact
+
+- Portfolio: https://samuel-ramirez-portfolio.vercel.app
+- LinkedIn: https://www.linkedin.com/in/samuel-ramirez-developer/
